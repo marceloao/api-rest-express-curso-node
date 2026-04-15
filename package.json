@@ -1,0 +1,20 @@
+{
+  "name": "05-express-parte1",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "config": "^4.4.1",
+    "debug": "^4.4.3",
+    "express": "^5.2.1",
+    "joi": "^18.1.2",
+    "morgan": "^1.10.1"
+  }
+}
